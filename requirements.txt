@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+face_recognition
+opencv-python
+SQLAlchemy
+pillow
+python-multipart
+streamlit
+requests
+numpy
+opencv-python-headless
